@@ -40,6 +40,56 @@ button{
       animation-delay: 0s;
       /* Delay before the animation starts */
     }
+    .evidencia-foto {
+    background-color: #c59b6d; /* tom base do papel kraft */
+    background-image:
+        radial-gradient(rgba(0, 0, 0, 0.06) 1px, transparent 0),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(0, 0, 0, 0.12) 100%);
+    background-size: 16px 16px, 100% 100%;
+    padding: 14px;
+    border: 2px solid #a67c52;
+    box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.45);
+}
+
+.evidencia-foto img {
+    max-width: 100%;
+    max-height: 240px;
+    width: auto;
+    height: auto;
+    display: block;
+}
+
+#conteudo {
+    width: 100%;
+    min-height: 85vh;
+    position: relative;
+}
+
+.evidencia {
+    position: absolute;
+    cursor: grab;
+    user-select: none;
+    touch-action: none; /* pro celular não tentar rolar a página ao arrastar */
+}
+
+.evidencia.arrastando {
+    cursor: grabbing;
+}
+#mesa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2400px;   /* tamanho fixo do quadro de cortiça! */
+    height: 1500px;
+    background-color: #9e6b3b; /* sua cortiça aqui */
+    border: 16px solid #4a2c11; /* moldura de madeira (opcional!) */
+    transform-origin: 0 0;
+}
+
+.evidencia-foto {
+    width: max-content;
+    /* ...seus estilos de kraft... */
+}
 
     @keyframes fadeInAnimation {
       to {
@@ -51,7 +101,7 @@ button{
 
 <body class="bg-black vh-100 m-0 d-flex flex-column">
 
-  <div class="flex-grow-1 d-flex justify-content-center align-items-center">
+  <div class="flex-grow-1 d-flex justify-content-center align-items-center overflow-hidden">
 
     <div id="loaderList" class="d-flex flex-column translate-middle-y align-items-center w-100">
     </div>
