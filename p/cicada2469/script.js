@@ -176,7 +176,7 @@ var part,
     forwards = true,
     skip_count = 0,
     skip_delay = 15,
-    speed = 1;//100
+    speed = 50;//100
 var wordflick = function (words, callback) {
     let len = words.length
     let letrinhas = setInterval(function () {
