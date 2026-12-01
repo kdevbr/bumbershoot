@@ -259,7 +259,7 @@ var wordflick = function (words, callback) {
                     alert("Codigo invalido");
                 }
 
-                if (data.Save.fim) {
+                if (data.Save?.fim) {
                     save.fim = true;
                 } else {
                     save.fim = false;
