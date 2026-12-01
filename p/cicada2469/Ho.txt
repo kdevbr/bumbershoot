@@ -1,0 +1,6 @@
+{
+	"User": "Caio Pinto",
+	"Pass": "Not Found",
+	"Method": "POST",
+	"RequestType": "REST-API"
+}
